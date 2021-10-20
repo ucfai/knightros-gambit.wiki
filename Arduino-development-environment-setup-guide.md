@@ -5,7 +5,7 @@ This will help you to get your arduino environment setup so you can seamlessly w
 We'll use this to flash the board with our code, but we won't use it to write the code
 [Arduino Downloads Page](https://www.arduino.cc/en/software)
     
-### 2) You need to turn on "Use external exitor":
+### 2) You need to turn on "Use external editor":
 ---
 This will make writing the code much easier
 1. Open the File tab and select preferences.
@@ -46,13 +46,13 @@ Simply download and install this on your computer
 
 ### 6) Get the project from GitHub:
 ---
-Our most recent code will live on github
+Our most recent code will live on GitHub
 [Knightro's Gambit GitHub](https://github.com/ucfai/team-knightros-gambit)
 1. We need to clone the project, so open your git bash shell
 2. Navigate to a folder where you want the project to exist in the shell
 3. Run `git clone https://github.com/ucfai/team-knightros-gambit.git`
 4. Now you have the most recent version of the project!
-> Note: You can get the url for the git file from the green button on the home page, but I have it here for simplicity's sake.
+> Note: You can get the URL for the git file from the green button on the home page, but I have it here for simplicity's sake.
 
 ### 7) In VSCode, open the folder
 ---
@@ -61,6 +61,6 @@ Now VSCode will recognize the project as a git project and can treat it that way
 
 For now, all you need to worry about is running `git pull` in the project directory to get the most recent version of the code. I recommend doing this before you start working on the project after a bit, just to make sure you have the most recent code and so we don't have to clean up merge conflicts.
 
-> **NOTE:** The heardware team is only working out of the firmware sub-directory, please do NOT change anything outside of that folder
+> **NOTE:** The hardware team is only working out of the firmware sub-directory, please do NOT change anything outside of that folder
 
 _Written by: Lucas Saber (10/19/21)_
