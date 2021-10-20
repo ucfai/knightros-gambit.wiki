@@ -2,7 +2,7 @@
 This will help you to get your arduino environment setup so you can seamlessly work on the project :)
 ### 1) Download the Arduino IDE
 ---
-We'll use this to flash the board with our code, but we won't use it to write the code
+We'll use this to flash the board with our code, but we won't use it to write the code\
 [Arduino Downloads Page](https://www.arduino.cc/en/software)
     
 ### 2) You need to turn on "Use external editor":
@@ -32,7 +32,7 @@ This is necessary to actually upload to the ESP32
 
 ### 4) Download VSCode if you don't already have it
 ---
-You could use any editor, but VSCode is used in industry so it's recommended 
+You could use any editor, but VSCode is used in industry so it's recommended\
 [VSCode Downloads Page](https://code.visualstudio.com/download)
 
 We'll use it since it has GitHub support and is way better than coding in the arduino IDE. We'll need to run the IDE and VSCode at the same time to upload programs, but fortunately neither program takes up hardly any resources.
@@ -41,12 +41,12 @@ We'll just use this as an editor, so set it up however you want your coding envi
 ### 5) Download Git 
 ---
 We'll use this as our source control to keep track of file history and document the whole process
-Simply download and install this on your computer
+Simply download and install this on your computer\
 [Git Downloads Page](https://git-scm.com/downloads)
 
 ### 6) Get the project from GitHub:
 ---
-Our most recent code will live on GitHub
+Our most recent code will live on GitHub\
 [Knightro's Gambit GitHub](https://github.com/ucfai/team-knightros-gambit)
 1. We need to clone the project, so open your git bash shell
 2. Navigate to a folder where you want the project to exist in the shell
