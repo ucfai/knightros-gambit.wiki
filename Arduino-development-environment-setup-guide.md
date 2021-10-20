@@ -62,6 +62,8 @@ Now VSCode will recognize the project as a git project and can treat it that way
 
 For now, all you need to worry about is running `git pull` in the project directory to get the most recent version of the code. I recommend doing this before you start working on the project after a bit, just to make sure you have the most recent code and so we don't have to clean up merge conflicts.
 
+Also, if VSCode suggests the arduino plugin for .ino files, dismiss that. We want the arduino IDE to manage uploads.
+
 > **NOTE: The hardware team is only working out of the firmware sub-directory, please do NOT change anything outside of that folder**
 
 _Written by: Lucas Saber (10/19/21)_
