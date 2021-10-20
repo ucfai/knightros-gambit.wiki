@@ -26,7 +26,7 @@ This is necessary to actually upload to the ESP32
 8. Select flash frequency of 80MHz
 9. Select the correct port after plugging in the esp32, then you can upload a sketch!
     
-> Helpful arduino keyboard shortcuts:\
+Helpful arduino keyboard shortcuts:\
 > `CTRL+R` to compile\
 > `CTRL+U` to upload\
 > `CTRL+SHIFT+M` to open the serial monitor\
