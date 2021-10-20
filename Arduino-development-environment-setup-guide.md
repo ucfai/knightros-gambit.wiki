@@ -37,12 +37,12 @@ You could use any editor, but VSCode is used in industry so it's recommended\
 [VSCode Downloads Page](https://code.visualstudio.com/download)
 
 We'll use it since it has GitHub support and is way better than coding in the arduino IDE. We'll need to run the IDE and VSCode at the same time to upload programs, but fortunately neither program takes up hardly any resources.
-We'll just use this as an editor, so set it up however you want your coding environment
+We'll just use this as an editor, so set it up however you want your coding environment.
 
 ### 5) Download Git 
 ---
-We'll use this as our source control to keep track of file history and document the whole process
-Simply download and install this on your computer\
+We'll use this as our source control to keep track of file history and document the whole process.
+Simply download and install this on your computer.\
 [Git Downloads Page](https://git-scm.com/downloads)
 
 ### 6) Get the project from GitHub:
