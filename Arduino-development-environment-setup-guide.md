@@ -15,16 +15,20 @@ This will make writing the code much easier
 ### 3) Import the ESP32 board files:
 ---
 This is necessary to actually upload to the ESP32
-1. Click the Tools tab and hover over the board select flyout
-2. At the very top, click the "Boards Manager"
+1. Click the File tab and click preferences.
+2. In the "Additional Boards Manager URL, enter the following URL"
+   [ESP32 Boards](https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json)
+3. Click Ok and exit the menu.
+4. Click the Tools tab and hover over the board select flyout
+5. At the very top, click the "Boards Manager"
 (Once you open that, it will likely load for a little bit)
-3. You then need to search "esp32" and find "esp32 by Espressif Systems"
-4. Select the newest version and click install
-5. When that finishes you can click close
-6. Go back to the boards flyout under Tools and select "DOIT ESP32 DEVKIT V1"
-7. Select upload speed of 921600
-8. Select flash frequency of 80MHz
-9. Select the correct port after plugging in the esp32, then you can upload a sketch!
+6. You then need to search "esp32" and find "esp32 by Espressif Systems"
+7. Select the newest version and click install
+8. When that finishes you can click close
+9. Go back to the boards flyout under Tools and select "DOIT ESP32 DEVKIT V1"
+10. Select upload speed of 921600
+11. Select flash frequency of 80MHz
+12. Select the correct port after plugging in the esp32, then you can upload a sketch!
     
 > Helpful arduino keyboard shortcuts:\
 > `CTRL+R` to compile\
